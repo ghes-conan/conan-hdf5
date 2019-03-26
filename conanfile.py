@@ -151,3 +151,4 @@ class Hdf5Conan(ConanFile):
         self.cpp_info.libs = ["hdf5", "hdf5_hl"]
         if self.options.cxx:
             self.cpp_info.libs.append("hdf5_cpp")
+            self.cpp_info.libs.append("hdf5_hl_cpp")
